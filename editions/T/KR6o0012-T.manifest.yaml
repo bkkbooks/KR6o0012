@@ -9,7 +9,7 @@ assets:
   - {seq: 2, filename: KR6o0012_002-T.yaml, hash: 'sha256:9dc57da4e74b3369075f0986d447d2b74aec620236995684a7d8487607da2ceb'}
   - {seq: 3, filename: KR6o0012_003-T.yaml, hash: 'sha256:dd7cf21e15db4a6052120184d70d733ebedcba49ff043a9e1917d78699c81c55'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6o0012_001-T.markers.yaml, hash: 'sha256:1dca65cd95b3e03e9bae7e67cb2452caa1560e020e69af03ff5eb44a76eedbcd'}
+  - {seq: 1, role: markers, filename: assets/KR6o0012_001-T.markers.yaml, hash: 'sha256:6afed0ea0040c8d223388dc310681ff520fbf5e2c8c2f62668c4ffb12f6f3a59'}
   - {seq: 2, role: markers, filename: assets/KR6o0012_002-T.markers.yaml, hash: 'sha256:276d71042bf4371c9dd3b7c9befbb6a738ea972b437ed4faa02ef215c2c1a2dc'}
   - {seq: 3, role: markers, filename: assets/KR6o0012_003-T.markers.yaml, hash: 'sha256:24e93f9c318eff14eb9540fca88aaaf46966e7ed51f0221cad6e11570578da60'}
 table_of_contents:
@@ -67,4 +67,4 @@ metadata:
     path: data/tls/KR6o0012.xml
   edition:
     short: T
-hash: sha256:35858aab7dbdddecf3b10b5536043d2e8bc303273ce179c22e65c933699b8b11
+hash: sha256:0a3209829f109e0cba33fcb20192a25fab2a17d367578817ec338bbba9e6c948
